@@ -1,4 +1,13 @@
-  &ensp; OpenNCC DK is an open source programmable AI camera equipped with Intel Movidius Myriad X Visual Processing Unit (VPU). It is a low-power system-on-chip (SoC) used for deep learning and other artificial intelligence vision application acceleration for drones, smart cameras, VR/AR and other devices. Under the same power consumption conditions, the performance of the deep neural network (DNN) provided by Myriad X is ten times that of Myriad 2. Based on the theoretical 4+ TOPS computing power of Myriad X, the DNN peak throughput of more than one trillion times per second (TOPS) is reached.
+Supported Platforms:
+
+    Linux
+
+Supported Architecture:
+
+    i386 / i586 / i686 / x86_64
+    armv6l / armv7l / aarch64 / armv8
+ 
+ &ensp; OpenNCC DK is an open source programmable AI camera equipped with Intel Movidius Myriad X Visual Processing Unit (VPU). It is a low-power system-on-chip (SoC) used for deep learning and other artificial intelligence vision application acceleration for drones, smart cameras, VR/AR and other devices. Under the same power consumption conditions, the performance of the deep neural network (DNN) provided by Myriad X is ten times that of Myriad 2. Based on the theoretical 4+ TOPS computing power of Myriad X, the DNN peak throughput of more than one trillion times per second (TOPS) is reached.
 
   &ensp; OpenNCC DK is composed of SENSOR board and CORE board, equipped with 2MP pixel sensor. OpenNCC DK's CORE board uses the CSI_MIPI_RX 4lane interface to exchange data with the CORE board. The maximum sensor resolution is 20M@30fps, and it also supports 3D modules and infrared modules. CORE board output interface USB2.0/3.0, equipped with 4G/8G/16G LPDDR4. 
   OpenNCC DK function:
@@ -39,8 +48,12 @@ As long as it is a model in OpenVINO standard format, after format conversion an
 |  Hardware  |
 | Size | 38 mm x 38 mm x 45mm |
 | Weight| 31 g|
-| | |
-| | |
-| | |
-| | |
-| | |
+| VPU | Intel Movidius Myriad X MV2085 |
+| RAM | 4Gb |
+| Data interface | USB Type-C 2.0/3.0|
+| Power| 5V / 2A|
+| Camera module| 2MP Visible light module|
+| Resolution | 1920 x 1080|
+| Frame rate| 30Hz|
+| FOV (H)| 50°|
+![](https://cdn.eyecloud.ai/static/v2/Open_NCC_Knight_website.png)
