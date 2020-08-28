@@ -35,6 +35,11 @@ As long as it is a model in OpenVINO standard format, after format conversion an
 ||4. Camera photo, reset, etc. |
 | OpenView function| Configure camera parameters, configure camera local AI model |
 | OpenNCC CDK Supported OS | Linux / windows |
+| OpenNCC View | Linux |
+|  Hardware  |
+| Size | 38 mm x 38 mm x 45mm |
+| Weight| 31 g|
+| | |
 | | |
 | | |
 | | |
