@@ -1,6 +1,6 @@
 Welcome to the OpenNCC-SDK wiki!
 
 * ### [[OpenNCC DK Introduction]]
-* ### [[OpenVINO Installation Guide]]
+* ### [[OpenNCC getting start]]
 * ### [[OpenNCC Hardware Manual]]
 * ### [[OpenNCC Software Manual]]
