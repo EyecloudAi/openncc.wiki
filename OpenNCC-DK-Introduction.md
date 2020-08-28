@@ -56,4 +56,5 @@ As long as it is a model in OpenVINO standard format, after format conversion an
 | Resolution | 1920 x 1080|
 | Frame rate| 30Hz|
 | FOV (H)| 50°|
+
 ![](https://cdn.eyecloud.ai/static/v2/Open_NCC_Knight_website.png)
