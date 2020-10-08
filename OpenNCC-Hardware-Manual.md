@@ -59,7 +59,9 @@
 |    | 29  | CAM_A_D3_P     | MIPI data pair 3 differential signal + | /                          |
 |    | 30  | CAM_A_D3_N     | MIPI data pair 3 differential signal - | /                          |
 * Boot Mode Description:
-![](images/bootmode.png)
+
+![](https://github.com/EyecloudAi/OpenNCC-SDK/blob/wikidocs/Docs/bootmode.jpg)
+
 * Specifications：
 
 | Size           | 38 mm x 38 mm x 45mm           |
