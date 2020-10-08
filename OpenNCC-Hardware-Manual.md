@@ -60,7 +60,7 @@
 |    | 30  | CAM_A_D3_N     | MIPI data pair 3 differential signal - | /                          |
 * Boot Mode Description:
 
-![](https://github.com/EyecloudAi/OpenNCC-SDK/blob/wikidocs/Docs/bootmode.jpg)
+[[https://github.com/EyecloudAi/OpenNCC-SDK/blob/wikidocs/Docs/bootmode.jpg]]
 
 * Specifications：
 
