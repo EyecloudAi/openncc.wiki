@@ -1,1 +1,1 @@
-www.openncc.com.cn
+www.openncc.com
