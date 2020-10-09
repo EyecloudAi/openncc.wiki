@@ -1,6 +1,3 @@
 Welcome to the OpenNCC-SDK wiki!
 
-* ### [[OpenNCC DK Introduction]]
-* ### [[OpenNCC Getting Start]]
-* ### [[OpenNCC Hardware Manual]]
-* ### [[OpenNCC Software Manual]]
+![Online Docs](https://eyecloudai.github.io/OpenNCC-SDK/)
